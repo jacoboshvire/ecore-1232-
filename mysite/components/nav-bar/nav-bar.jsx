@@ -1,7 +1,7 @@
 /** @format */
 
 import Link from "next/link";
-import { TransitionLink } from "../utilis/TransitionLink";
+import { TransitionLink } from "../utilis/transitionLink";
 
 export const FlipNav = () => {
   return (
