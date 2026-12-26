@@ -17,9 +17,7 @@ export const FlipNav = () => {
 const NavLeft = () => {
   return (
     <div className='flex items-center gap-6'>
-      <Link href='/'>
-        <Logo />
-      </Link>
+      <TransitionLink href='/'>Home</TransitionLink>
       <TransitionLink href='/about'>About</TransitionLink>
       <TransitionLink href='/works'>Works</TransitionLink>
       <TransitionLink href='/articles'>Articles</TransitionLink>
