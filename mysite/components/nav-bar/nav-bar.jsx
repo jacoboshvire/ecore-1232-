@@ -14,7 +14,9 @@ export const FlipNav = () => {
 const NavLeft = () => {
   return (
     <div className='navbar'>
-      <TransitionLink href='/'>Home</TransitionLink>
+      <TransitionLink href='/'>
+        <HomeIcon /> <p> Home</p>
+      </TransitionLink>
       <TransitionLink href='/about'>About</TransitionLink>
       <TransitionLink href='/works'>Works</TransitionLink>
       <TransitionLink href='/articles'>Articles</TransitionLink>
