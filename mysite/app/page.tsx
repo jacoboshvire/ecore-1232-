@@ -1,7 +1,7 @@
 /** @format */
 
 import Image from "next/image";
-import Home from "./home.jsx";
+import Home from "./home";
 
 export default function Home() {
   return (
