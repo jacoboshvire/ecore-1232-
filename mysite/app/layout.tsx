@@ -3,7 +3,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { FlipNav } from "@/components/nav-bar/NavBar";
+import { FlipNav } from "@/components/nav-bar/nav-bar";
 
 const inter = Inter({ subsets: ["latin"] });
 

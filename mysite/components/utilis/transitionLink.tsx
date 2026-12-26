@@ -1,3 +1,5 @@
+/** @format */
+
 "use client";
 import Link, { LinkProps } from "next/link";
 import React from "react";
@@ -20,7 +22,7 @@ export const TransitionLink: React.FC<TransitionLinkProps> = ({
   const router = useRouter();
 
   const handleTransition = async (
-    e: React.MouseEvent<HTMLAnchorElement, MouseEvent>
+    e: React.MouseEvent<HTMLAnchorElement, MouseEvent>,
   ) => {
     e.preventDefault();
     const body = document.querySelector("body");
