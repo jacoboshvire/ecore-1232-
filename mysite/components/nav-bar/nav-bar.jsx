@@ -18,9 +18,9 @@ const NavLeft = () => {
   return (
     <div className='navbar'>
       <TransitionLink href='/about'>About</TransitionLink>
-      <TransitionLink href='/community'>Community</TransitionLink>
-      <TransitionLink href='/pricing'>Pricing</TransitionLink>
-      <TransitionLink href='/company'>Company</TransitionLink>
+      <TransitionLink href='/articles'>Articles</TransitionLink>
+      <TransitionLink href='/home'>Home</TransitionLink>
+      <TransitionLink href='/works'>Works</TransitionLink>
     </div>
   );
 };
