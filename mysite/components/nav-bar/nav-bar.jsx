@@ -21,9 +21,8 @@ const NavLeft = () => {
         <Logo />
       </Link>
       <TransitionLink href='/about'>About</TransitionLink>
-      <TransitionLink href='/community'>Community</TransitionLink>
-      <TransitionLink href='/pricing'>Pricing</TransitionLink>
-      <TransitionLink href='/company'>Company</TransitionLink>
+      <TransitionLink href='/works'>Works</TransitionLink>
+      <TransitionLink href='/articles'>Articles</TransitionLink>
     </div>
   );
 };
