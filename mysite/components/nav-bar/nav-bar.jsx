@@ -5,11 +5,8 @@ import { TransitionLink } from "../utilis/transitionLink";
 
 export const FlipNav = () => {
   return (
-    <nav className='p-4 flex items-center justify-between relative'>
+    <nav className='navbar-container'>
       <NavLeft />
-      <button className='px-4 py-2 bg-gradient-to-r from-violet-600 to-indigo-600 text-white font-medium rounded-md whitespace-nowrap'>
-        Sign in
-      </button>
     </nav>
   );
 };
