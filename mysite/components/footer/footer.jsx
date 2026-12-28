@@ -24,7 +24,7 @@ const Icon = () => {
     },
     {
       title: "linkedin",
-      href: "https://www.linkedin.com/in/jacob-shevire/",
+      href: "https://www.linkedin.com/in/ejiro-oshevire-b074ba250",
       icon: (
         <svg
           width='40'
