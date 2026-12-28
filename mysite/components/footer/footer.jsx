@@ -42,7 +42,7 @@ const Icon = () => {
     },
     {
       title: "npm",
-      href: "https://www.npmjs.com/~jacobshevire",
+      href: "https://www.npmjs.com/~jacob_ejiro",
       icon: (
         <svg
           width='40'
