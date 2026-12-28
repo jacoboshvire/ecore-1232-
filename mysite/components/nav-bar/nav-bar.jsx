@@ -25,7 +25,7 @@ export const FlipNav = () => {
 const NavLeft = () => {
   const pathname = usePathname();
 
-  const [isOpen, setIsOpen] = useState(false);
+  const [hoveredPath, setHoveredPath] = useState(null);
 
   const navItems = [
     {
@@ -58,26 +58,26 @@ const NavLeft = () => {
             ? pathname === "/"
             : pathname === href || pathname.startsWith(`${href}/`);
 
+        const isHovered = hoveredPath === href;
+
+        const isOpen = isActive || isHovered;
+
         return (
           <TransitionLink key={href} href={href}>
             <div
-              className={`link_btu ${isActive ? "active" : ""}`}
-              onMouseEnter={() => setIsOpen(!isOpen)}
+              className={`link_btu 
+                ${isActive ? "active" : ""} 
+                ${isOpen ? "expanded" : ""}`}
+              onMouseEnter={() => setHoveredPath(href)}
+              onMouseLeave={() => setHoveredPath(null)}
             >
               <span className='nav-icon'>
                 <Icon />
               </span>
 
-              {(isActive && (
-                <span className='nav-label'>
-                  <span>{label}</span>
-                </span>
-              )) ||
-                (handleClick && (
-                  <span className='nav-label'>
-                    <span>{label}</span>
-                  </span>
-                ))}
+              <span className='nav-label'>
+                <span>{label}</span>
+              </span>
             </div>
           </TransitionLink>
         );
