@@ -84,10 +84,6 @@
   line-height: 24px;
 }
 
-.link_btu.active {
-  border: 0.75px solid #3a3a3a;
-}
-
 /* Reveal label on hover BEFORE clicking */
 
 .link_btu:hover .nav-label {
@@ -114,6 +110,7 @@
 
 .link_btu.active {
   background-color: #383838;
+  border: 0.75px solid #3a3a3a;
 }
 
 .link_btu.active:hover {
