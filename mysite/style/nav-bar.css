@@ -115,6 +115,7 @@
 
 .link_btu.active:hover {
   background-color: #454545;
+  border: 0.75px solid #3a3a3a;
 }
 
 /* Keyboard navigation */
