@@ -13,6 +13,8 @@ import "../../style/nav-bar.css";
 
 const [isOpen, setIsOpen] = useState(false);
 
+setIsOpen(!isOpen);
+
 export const FlipNav = () => {
   return (
     <nav className='navbar-container'>
@@ -25,7 +27,7 @@ const NavLeft = () => {
   return (
     <div className='navbar'>
       <TransitionLink href='/'>
-        <HomeIcon /> <p> Home</p>
+        <HomeIcon /> <p {isOpen ? 'className="active"' : ''}> Home</p>
       </TransitionLink>
       <TransitionLink href='/about'>
         <AboutIcon /> <p> About</p>
