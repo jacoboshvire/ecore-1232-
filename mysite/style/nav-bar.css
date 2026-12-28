@@ -21,7 +21,7 @@
 
 .navbar a {
   display: block;
-  color: #ffffff;
+  color: var(--foreground-color);
   text-decoration: none;
   flex-shrink: 0;
   border-radius: 12px;
