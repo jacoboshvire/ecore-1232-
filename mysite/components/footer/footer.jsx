@@ -71,7 +71,12 @@ export const Footer = () => {
 const FooterContent = () => {
   return (
     <footer className='footer-container'>
-      <p>&copy; {new Date().getFullYear()} My Website. All rights reserved.</p>
+      <div className='name_copy'>
+        <p className='footer-name'>Jacob Oshevire</p>
+        <p className='footer-copy'>
+          &copy; copyright 2026 Ejiro Jacob Oshevire. All rights reserved.
+        </p>
+      </div>
     </footer>
   );
 };
