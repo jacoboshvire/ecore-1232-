@@ -30,7 +30,9 @@ const NavLeft = () => {
   return (
     <div className='navbar'>
       <TransitionLink href='/'>
-        <HomeIcon /> {pathname === "/" && <p> Home</p>}
+        <div className='link_btu'>
+          <HomeIcon /> {pathname === "/" && <p> Home</p>}
+        </div>
       </TransitionLink>
       <TransitionLink href='/about'>
         <AboutIcon /> {pathname === "/about" && <p> About</p>}
