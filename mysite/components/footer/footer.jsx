@@ -6,6 +6,7 @@ const Icon = () => {
   const iconList = [
     {
       title: "github",
+      href: "https://github.com/jacobshevire",
       icon: (
         <svg
           width='40'
@@ -23,6 +24,7 @@ const Icon = () => {
     },
     {
       title: "linkedin",
+      href: "https://www.linkedin.com/in/jacob-shevire/",
       icon: (
         <svg
           width='40'
@@ -40,6 +42,7 @@ const Icon = () => {
     },
     {
       title: "npm",
+      href: "https://www.npmjs.com/~jacobshevire",
       icon: (
         <svg
           width='40'
