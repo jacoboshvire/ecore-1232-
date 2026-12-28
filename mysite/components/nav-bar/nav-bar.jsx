@@ -50,11 +50,8 @@ const NavLeft = () => {
       >
         <WorksIcon /> {isOpen && <p> Works</p>}
       </TransitionLink>
-      <TransitionLink
-        href='/articles'
-        {...(pathname === "/articles" && router.prefetch("/articles"))}
-      >
-        <ArticlesIcon /> {isOpen && <p> Articles</p>}
+      <TransitionLink href='/articles'>
+        <ArticlesIcon /> {pathname === "/articles" && <p> Articles</p>}
       </TransitionLink>
     </div>
   );
