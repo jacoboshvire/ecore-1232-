@@ -12,10 +12,10 @@
 .navbar {
   display: flex;
   gap: 1rem;
-  background-color: #222222;
+  background-color: var(--subcolor);
   padding: 10px;
   border-radius: 9999px;
-  border: 0.75px solid #444444;
+  border: var(--border);
 }
 
 /* Navigation links */
@@ -121,7 +121,7 @@
 /* Keyboard navigation */
 
 .navbar a:focus-visible {
-  outline: 2px solid #ffffff;
+  outline: 2px solid var(--foreground);
   outline-offset: 3px;
 }
 
