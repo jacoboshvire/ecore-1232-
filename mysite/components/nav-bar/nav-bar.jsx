@@ -29,18 +29,10 @@ const NavLeft = () => {
   const [isOpen, setIsOpen] = useState(false);
   return (
     <div className='navbar'>
-      <TransitionLink
-        href='/'
-        onMouseEnter={() => setIsOpen(true)}
-        onMouseLeave={() => setIsOpen(false)}
-      >
+      <TransitionLink href='/'>
         <HomeIcon /> {pathname === "/" && <p> Home</p>}
       </TransitionLink>
-      <TransitionLink
-        href='/about'
-        onMouseEnter={() => setIsOpen(true)}
-        onMouseLeave={() => setIsOpen(false)}
-      >
+      <TransitionLink href='/about'>
         <AboutIcon /> {pathname === "/about" && <p> About</p>}
       </TransitionLink>
       <TransitionLink href='/works'>
