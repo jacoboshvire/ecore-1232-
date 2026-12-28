@@ -60,9 +60,11 @@ const NavLeft = () => {
                 <Icon />
               </span>
 
-              <span className='nav-label'>
-                <span>{label}</span>
-              </span>
+              {isActive && (
+                <span className='nav-label'>
+                  <span>{label}</span>
+                </span>
+              )}
             </div>
           </TransitionLink>
         );
