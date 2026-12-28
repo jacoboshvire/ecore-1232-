@@ -21,10 +21,10 @@
 
 .navbar a {
   display: block;
-  color: var(--foreground-color);
+  color: var(--foreground);
   text-decoration: none;
   flex-shrink: 0;
-  border-radius: 12px;
+  border-radius: 50%;
 }
 
 /* Navigation button */
