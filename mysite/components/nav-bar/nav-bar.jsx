@@ -14,8 +14,6 @@ import "../../style/nav-bar.css";
 import { usePathname, useRouter } from "next/navigation";
 
 export const FlipNav = () => {
-  const pathname = usePathname();
-
   return (
     <nav className='navbar-container'>
       <NavLeft />
@@ -25,6 +23,8 @@ export const FlipNav = () => {
 
 const NavLeft = () => {
   //useState hook to manage the state of the navigation bar
+  const pathname = usePathname();
+  const router = useRouter();
 
   const [isOpen, setIsOpen] = useState(false);
   return (
@@ -52,7 +52,7 @@ const NavLeft = () => {
       </TransitionLink>
       <TransitionLink
         href='/articles'
-        {}
+        {...(pathname === "/articles" && router.prefetch("/articles"))}
       >
         <ArticlesIcon /> {isOpen && <p> Articles</p>}
       </TransitionLink>
