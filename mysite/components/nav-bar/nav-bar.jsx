@@ -8,6 +8,9 @@ import { usePathname } from "next/navigation";
 // Components
 import { TransitionLink } from "../utilis/transitionLink";
 
+//react hooks
+import { useState } from "react";
+
 // Styles
 import "../../style/nav-bar.css";
 
