@@ -2,4 +2,7 @@
 
 .navbar-container {
   display: flex;
+  postion: fixed;
+  bottom: 0;
+  width: 100%;
 }
