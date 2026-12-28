@@ -9,6 +9,10 @@
   padding: 2rem 0;
 }
 
-.navbar-container > * {
-  margin: 0 1rem;
+.navbar {
+  display: flex;
+  gap: 2rem;
+  background-color: #000000;
+  padding: 1rem 2rem;
+  border-radius: 9999px;
 }
