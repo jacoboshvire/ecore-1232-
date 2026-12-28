@@ -32,15 +32,11 @@
   display: flex;
   align-items: center;
   justify-content: flex-start;
-
   padding: 12px 20px;
   border-radius: 120px;
-
   cursor: pointer;
   overflow: hidden;
-
   background-color: transparent;
-
   transition: background-color 0.3s ease;
 }
 
