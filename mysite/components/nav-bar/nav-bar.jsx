@@ -58,6 +58,10 @@ const NavLeft = () => {
             ? pathname === "/"
             : pathname === href || pathname.startsWith(`${href}/`);
 
+        const handleClick = () => {
+          setIsOpen(!isOpen);
+        };
+
         return (
           <TransitionLink key={href} href={href}>
             <div className={`link_btu ${isActive ? "active" : ""}`}>
