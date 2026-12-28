@@ -6,7 +6,7 @@ const Icon = () => {
   const iconList = [
     {
       title: "github",
-      href: "https://github.com/jacobshevire",
+      href: "https://github.com/jacoboshvire",
       icon: (
         <svg
           width='40'
