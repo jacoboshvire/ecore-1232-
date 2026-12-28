@@ -3,7 +3,7 @@
 "use client";
 
 //react hooks
-import useState from "react";
+import { useState } from "react";
 
 // components
 import { TransitionLink } from "../utilis/transitionLink";
