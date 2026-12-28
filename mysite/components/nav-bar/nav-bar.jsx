@@ -9,7 +9,13 @@ import { useState } from "react";
 import { TransitionLink } from "../utilis/transitionLink";
 import "../../style/nav-bar.css";
 
+//nextjs components
+
+import { usePathname, useRouter } from "next/navigation";
+
 export const FlipNav = () => {
+  const pathname = usePathname();
+
   return (
     <nav className='navbar-container'>
       <NavLeft />
@@ -46,8 +52,7 @@ const NavLeft = () => {
       </TransitionLink>
       <TransitionLink
         href='/articles'
-        onMouseEnter={() => setIsOpen(true)}
-        onMouseLeave={() => setIsOpen(false)}
+        {}
       >
         <ArticlesIcon /> {isOpen && <p> Articles</p>}
       </TransitionLink>
