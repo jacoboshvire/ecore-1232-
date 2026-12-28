@@ -34,21 +34,17 @@ const NavLeft = () => {
         onMouseEnter={() => setIsOpen(true)}
         onMouseLeave={() => setIsOpen(false)}
       >
-        <HomeIcon /> {isOpen && <p> Home</p>}
+        <HomeIcon /> {pathname === "/" && <p> Home</p>}
       </TransitionLink>
       <TransitionLink
         href='/about'
         onMouseEnter={() => setIsOpen(true)}
         onMouseLeave={() => setIsOpen(false)}
       >
-        <AboutIcon /> {isOpen && <p> About</p>}
+        <AboutIcon /> {pathname === "/about" && <p> About</p>}
       </TransitionLink>
-      <TransitionLink
-        href='/works'
-        onMouseEnter={() => setIsOpen(true)}
-        onMouseLeave={() => setIsOpen(false)}
-      >
-        <WorksIcon /> {isOpen && <p> Works</p>}
+      <TransitionLink href='/works'>
+        <WorksIcon /> {pathname === "/works" && <p> Works</p>}
       </TransitionLink>
       <TransitionLink href='/articles'>
         <ArticlesIcon /> {pathname === "/articles" && <p> Articles</p>}
