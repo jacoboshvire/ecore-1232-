@@ -109,8 +109,8 @@
 /* Active page background */
 
 .link_btu.active {
-  background-color: #383838;
-  border: 0.75px solid #3a3a3a;
+  background-color: var(--darkSubcolor);
+  border: var(--border);
 }
 
 .link_btu.active:hover {
