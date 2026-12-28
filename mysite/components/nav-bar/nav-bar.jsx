@@ -62,7 +62,7 @@ const NavLeft = () => {
           <TransitionLink key={href} href={href}>
             <div
               className={`link_btu ${isActive ? "active" : ""}`}
-              onClick={() => setIsOpen(!isOpen)}
+              onMouseEnter={() => setIsOpen(!isOpen)}
             >
               <span className='nav-icon'>
                 <Icon />
