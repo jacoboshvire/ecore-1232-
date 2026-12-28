@@ -70,12 +70,26 @@ export const Footer = () => {
 
 const FooterContent = () => {
   return (
-    <footer className='footer-container'>
+    <footer className='footer_container'>
       <div className='footer_name_copy'>
         <p className='footer_name'>Jacob Oshevire</p>
         <p className='footer_copy'>
           &copy; copyright 2026 Ejiro Jacob Oshevire. All rights reserved.
         </p>
+      </div>
+
+      <div className='footer_icons'>
+        {iconList.map((iconItem, index) => (
+          <a
+            key={index}
+            href={iconItem.href}
+            target='_blank'
+            rel='noopener noreferrer'
+            className='footer_icon_link'
+          >
+            {iconItem.icon}
+          </a>
+        ))}
       </div>
     </footer>
   );
