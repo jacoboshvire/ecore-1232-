@@ -11,7 +11,7 @@ import "../../style/nav-bar.css";
 
 //useState hook to manage the state of the navigation bar
 
-const [isOpen, setIsOpen] = useState(false);
+const [isOpen, setIsOpen] = useState("false");
 
 setIsOpen(!isOpen);
 
@@ -27,16 +27,16 @@ const NavLeft = () => {
   return (
     <div className='navbar'>
       <TransitionLink href='/'>
-        <HomeIcon /> <p> Home</p>
+        <HomeIcon /> {isOpen && <p> Home</p>}
       </TransitionLink>
       <TransitionLink href='/about'>
-        <AboutIcon /> <p> About</p>
+        <AboutIcon /> {isOpen && <p> About</p>}
       </TransitionLink>
       <TransitionLink href='/works'>
-        <WorksIcon /> <p> Works</p>
+        <WorksIcon /> {isOpen && <p> Works</p>}
       </TransitionLink>
       <TransitionLink href='/articles'>
-        <ArticlesIcon /> <p> Articles</p>
+        <ArticlesIcon /> {isOpen && <p> Articles</p>}
       </TransitionLink>
     </div>
   );
