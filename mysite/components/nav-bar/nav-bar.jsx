@@ -63,7 +63,7 @@ const NavLeft = () => {
           onMouseLeave={() => setIsOpen(false)}
         >
           <ArticlesIcon />{" "}
-          {pathname === "/articles" || (isOpen && <p> Articles</p>)}
+          {(pathname === "/articles" ||isOpen )&& <p> Articles</p>)}
         </div>
       </TransitionLink>
     </div>
