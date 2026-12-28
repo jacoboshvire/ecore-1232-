@@ -59,7 +59,7 @@ const NavLeft = () => {
             : pathname === href || pathname.startsWith(`${href}/`);
 
         const handleClick = () => {
-          setIsOpen(!isOpen);
+          setIsOpen(isOpen);
         };
 
         return (
@@ -72,11 +72,16 @@ const NavLeft = () => {
                 <Icon />
               </span>
 
-              {isActive && (
+              {(isActive && (
                 <span className='nav-label'>
                   <span>{label}</span>
                 </span>
-              )}
+              )) ||
+                (handleClick && (
+                  <span className='nav-label'>
+                    <span>{label}</span>
+                  </span>
+                ))}
             </div>
           </TransitionLink>
         );
