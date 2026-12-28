@@ -5,7 +5,7 @@
 //react hooks
 import useState from "react";
 
-// import Link from "next/link";
+// components
 import { TransitionLink } from "../utilis/transitionLink";
 import "../../style/nav-bar.css";
 
