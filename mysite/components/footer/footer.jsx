@@ -50,9 +50,9 @@ const Icon = () => {
         >
           <path
             d='M5 5V35H35V5H5ZM29.375 10.625H10.625V29.375H20V14.375H25.625V29.375H29.375V10.625Z'
-            fill-rule='evenodd'
-            clip-rule='evenodd'
-            fill='#222222'
+            fillRule='evenodd'
+            clipRule='evenodd'
+            fill='white'
           />
         </svg>
       ),
