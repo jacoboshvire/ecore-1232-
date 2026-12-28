@@ -9,6 +9,10 @@ import useState from "react";
 import { TransitionLink } from "../utilis/transitionLink";
 import "../../style/nav-bar.css";
 
+//useState hook to manage the state of the navigation bar
+
+const [isOpen, setIsOpen] = useState(false);
+
 export const FlipNav = () => {
   return (
     <nav className='navbar-container'>
