@@ -1,5 +1,10 @@
 /** @format */
 
+"use client";
+
+//react hooks
+import React, { useState, useEffect } from "react";
+
 // import Link from "next/link";
 import { TransitionLink } from "../utilis/transitionLink";
 import "../../style/nav-bar.css";
