@@ -57,11 +57,7 @@ const NavLeft = () => {
         </div>
       </TransitionLink>
       <TransitionLink href='/articles'>
-        <div
-          className='link_btu'
-          onMouseEnter={() => setIsOpen(true)}
-          onMouseLeave={() => setIsOpen(false)}
-        >
+        <div className='link_btu' onMouseEnter={() => setIsOpen(true)}>
           <ArticlesIcon /> {pathname === "/articles" && <p> Articles</p>}
         </div>
       </TransitionLink>
