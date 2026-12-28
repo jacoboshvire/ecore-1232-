@@ -8,9 +8,6 @@ import { usePathname } from "next/navigation";
 // Components
 import { TransitionLink } from "../utilis/transitionLink";
 
-//react hooks
-import { useState } from "react";
-
 // Styles
 import "../../style/nav-bar.css";
 
@@ -24,8 +21,6 @@ export const FlipNav = () => {
 
 const NavLeft = () => {
   const pathname = usePathname();
-
-  const [hoveredPath, setHoveredPath] = useState(null);
 
   const navItems = [
     {
@@ -56,22 +51,12 @@ const NavLeft = () => {
         const isActive =
           href === "/"
             ? pathname === "/"
-            : pathname === href || pathname.startsWith(`${href}/`);
-
-        const isHovered = hoveredPath === href;
-
-        const isOpen = isActive || isHovered;
+            : pathname === href || pathname?.startsWith(`${href}/`);
 
         return (
           <TransitionLink key={href} href={href}>
-            <div
-              className={`link_btu 
-                ${isActive ? "active" : ""} 
-                ${isOpen ? "expanded" : ""}`}
-              onMouseEnter={() => setHoveredPath(href)}
-              onMouseLeave={() => setHoveredPath(null)}
-            >
-              <span className='nav-icon'>
+            <div className={`link_btu ${isActive ? "active" : ""}`}>
+              <span className='nav-icon' aria-hidden='true'>
                 <Icon />
               </span>
 
@@ -85,6 +70,8 @@ const NavLeft = () => {
     </div>
   );
 };
+
+// Home Icon
 
 const HomeIcon = () => {
   return (
@@ -103,6 +90,8 @@ const HomeIcon = () => {
   );
 };
 
+// About Icon
+
 const AboutIcon = () => {
   return (
     <svg
@@ -119,6 +108,8 @@ const AboutIcon = () => {
     </svg>
   );
 };
+
+// Works Icon
 
 const WorksIcon = () => {
   return (
@@ -138,6 +129,8 @@ const WorksIcon = () => {
     </svg>
   );
 };
+
+// Articles Icon
 
 const ArticlesIcon = () => {
   return (
