@@ -1,1 +1,5 @@
-navbar-container.
+/** @format */
+
+.navbar-container {
+  display: flex;
+}
