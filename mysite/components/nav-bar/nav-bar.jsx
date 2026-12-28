@@ -27,7 +27,7 @@ const NavLeft = () => {
   return (
     <div className='navbar'>
       <TransitionLink href='/'>
-        <HomeIcon /> <p {isOpen ? 'className="active"' : ''}> Home</p>
+        <HomeIcon /> <p> Home</p>
       </TransitionLink>
       <TransitionLink href='/about'>
         <AboutIcon /> <p> About</p>
