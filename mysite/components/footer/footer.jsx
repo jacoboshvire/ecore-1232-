@@ -71,9 +71,9 @@ export const Footer = () => {
 const FooterContent = () => {
   return (
     <footer className='footer-container'>
-      <div className='name_copy'>
-        <p className='footer-name'>Jacob Oshevire</p>
-        <p className='footer-copy'>
+      <div className='footer_name_copy'>
+        <p className='footer_name'>Jacob Oshevire</p>
+        <p className='footer_copy'>
           &copy; copyright 2026 Ejiro Jacob Oshevire. All rights reserved.
         </p>
       </div>
