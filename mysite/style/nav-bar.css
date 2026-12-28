@@ -16,3 +16,132 @@
   padding: 1rem 2rem;
   border-radius: 9999px;
 }
+
+/* Navigation links */
+
+.navbar a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+/* Navigation button */
+
+.link_btu {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  padding: 12px;
+  border-radius: 12px;
+
+  cursor: pointer;
+  overflow: hidden;
+
+  background-color: transparent;
+
+  transition: background-color 0.3s ease;
+}
+
+/* Navigation icon */
+
+.nav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 24px;
+  height: 24px;
+
+  flex-shrink: 0;
+}
+
+.nav-icon svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+/* Hidden label by default */
+
+.nav-label {
+  display: grid;
+  grid-template-columns: 0fr;
+
+  min-width: 0;
+  margin-left: 0;
+
+  opacity: 0;
+  white-space: nowrap;
+
+  transition:
+    grid-template-columns 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    margin-left 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.25s ease;
+}
+
+.nav-label > span {
+  min-width: 0;
+  overflow: hidden;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+/* Reveal label on hover BEFORE clicking */
+
+.link_btu:hover .nav-label {
+  grid-template-columns: 1fr;
+  margin-left: 8px;
+  opacity: 1;
+}
+
+/* Keep active page label visible */
+
+.link_btu.active .nav-label {
+  grid-template-columns: 1fr;
+  margin-left: 8px;
+  opacity: 1;
+}
+
+/* Hover background */
+
+.link_btu:hover {
+  background-color: #292929;
+}
+
+/* Active page background */
+
+.link_btu.active {
+  background-color: #383838;
+}
+
+.link_btu.active:hover {
+  background-color: #454545;
+}
+
+/* Keyboard navigation */
+
+.navbar a:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.navbar a:focus-visible .nav-label {
+  grid-template-columns: 1fr;
+  margin-left: 8px;
+  opacity: 1;
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .link_btu,
+  .nav-label {
+    transition: none;
+  }
+}
