@@ -30,18 +30,28 @@ const NavLeft = () => {
   return (
     <div className='navbar'>
       <TransitionLink href='/'>
-        <div className='link_btu'>
+        <div
+          className='link_btu'
+          onmouseEnter={() => setIsOpen(true)}
+          onMouseLeave={() => setIsOpen(false)}
+        >
           <HomeIcon /> {pathname === "/" && <p> Home</p>}
         </div>
       </TransitionLink>
       <TransitionLink href='/about'>
-        <AboutIcon /> {pathname === "/about" && <p> About</p>}
+        <div className='link_btu'>
+          <AboutIcon /> {pathname === "/about" && <p> About</p>}
+        </div>
       </TransitionLink>
       <TransitionLink href='/works'>
-        <WorksIcon /> {pathname === "/works" && <p> Works</p>}
+        <div className='link_btu'>
+          <WorksIcon /> {pathname === "/works" && <p> Works</p>}
+        </div>
       </TransitionLink>
       <TransitionLink href='/articles'>
-        <ArticlesIcon /> {pathname === "/articles" && <p> Articles</p>}
+        <div className='link_btu'>
+          <ArticlesIcon /> {pathname === "/articles" && <p> Articles</p>}
+        </div>
       </TransitionLink>
     </div>
   );
