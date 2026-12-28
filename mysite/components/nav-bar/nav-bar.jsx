@@ -25,6 +25,8 @@ export const FlipNav = () => {
 const NavLeft = () => {
   const pathname = usePathname();
 
+  const [isOpen, setIsOpen] = useState(false);
+
   const navItems = [
     {
       href: "/",
