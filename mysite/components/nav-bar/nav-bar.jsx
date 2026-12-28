@@ -2,6 +2,7 @@
 
 // import Link from "next/link";
 import { TransitionLink } from "../utilis/transitionLink";
+import "../../style/nav-bar.css";
 
 export const FlipNav = () => {
   return (
