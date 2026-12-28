@@ -31,7 +31,7 @@ const NavLeft = () => {
     <div className='navbar'>
       <TransitionLink href='/'>
         <div
-          className='link_btu'
+          className='link_btu1'
           onMouseEnter={() => setIsOpen(true)}
           onMouseLeave={() => setIsOpen(false)}
         >
