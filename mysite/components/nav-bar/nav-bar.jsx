@@ -74,6 +74,12 @@ const NavLeft = () => {
                   <span>{label}</span>
                 </span>
               )}
+
+              {handleClick && (
+                <span className={`nav-hover ${isOpen ? "open" : ""}`}>
+                  <span>{label}</span>
+                </span>
+              )}
             </div>
           </TransitionLink>
         );
