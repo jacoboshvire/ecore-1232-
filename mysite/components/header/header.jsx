@@ -5,7 +5,7 @@ import "../../style/header.css";
 
 export const Header = () => {
   return (
-    <div>
+    <div className='header_container'>
       <HeaderContent />
     </div>
   );
