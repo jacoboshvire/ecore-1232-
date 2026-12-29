@@ -10,6 +10,7 @@
   --border: 0.75px solid #c7c7c787;
   --footer-subcolor: #313131;
   --footer-border: 0.75px solid #5a5a5a89;
+  --subborder: 0.75px solid #d8d8d8ac;
 }
 
 @theme inline {
