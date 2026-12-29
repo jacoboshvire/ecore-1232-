@@ -58,7 +58,12 @@
 
 .header .header_contact a svg {
   display: block;
-  width: 20px;
-  height: 20px;
+  width: 16px;
+  height: 16px;
   fill: var(--foreground);
+  transition: fill 0.3s ease;
+}
+
+.header .header_contact a:hover svg {
+  fill: var(--accent);
 }
