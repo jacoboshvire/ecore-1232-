@@ -40,7 +40,7 @@
   background-color: var(--subcolor);
 }
 
-.footer_icon svg {
+.footer_icon_link svg {
   display: block;
   width: 24px;
   height: 24px;
