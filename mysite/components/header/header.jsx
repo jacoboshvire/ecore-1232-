@@ -9,7 +9,7 @@ export const Header = () => {
 const contact = [
   {
     title: "phone number",
-    href: "mailto:jacoshevier@gmail.com",
+    href: "tel:+447823681817",
     icon: (
       <svg
         width='24'
