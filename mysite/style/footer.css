@@ -31,23 +31,14 @@
   gap: 1rem;
 }
 
-.footer_icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 24px;
-  height: 24px;
-  background-color: var(--subcolor);
-}
-
 .footer_icon_link {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 24px;
-  height: 24px;
+  width: 44px;
+  height: 44px;
   background-color: var(--subcolor);
-  border-radius: 9999px;
+  border-radius: 1000px;
   transition: background-color 0.3s ease;
 }
 
