@@ -59,6 +59,23 @@ const HeaderContent = () => {
       <div className='logo_container'>
         <h1 className='header_name'>Jacob Oshevire</h1>
       </div>
+
+        <div className='header_contact'>
+            {contact.map((contactItem, index) => (
+                <a
+                    key={index}
+                    href={contactItem.href}
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='header_contact_link'
+                >
+                    {contactItem.icon}
+                </a>
+            ))}
+        </div>
+    </header>
+  );
+}
     </header>
   );
 };
