@@ -59,7 +59,7 @@ const HeaderContent = () => {
     <header className='header'>
       <div className='logo_container'>
         <span className='logo_icon'></span>
-        <h1 className='header_name'>Jacoshevire</h1>
+        <h1 className='header_name'>Jacobshevy</h1>
       </div>
 
       <div className='header_contact'>
