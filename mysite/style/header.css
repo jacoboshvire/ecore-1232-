@@ -4,6 +4,13 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 2rem 0;
   width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
 }
