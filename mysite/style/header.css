@@ -65,5 +65,5 @@
 }
 
 .header .header_contact a:hover svg {
-  fill: var(--accent);
+  transfrom: scale(1.2) rotate(10deg);
 }
