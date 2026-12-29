@@ -2,4 +2,6 @@
 
 .footer_container {
   background-color: var(--foreground);
+  color: var(--background);
+  display: flex;
 }
