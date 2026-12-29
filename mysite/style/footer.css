@@ -25,3 +25,16 @@
   font-size: 1rem;
   font-weight: 200;
 }
+
+.footer_icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer_icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
