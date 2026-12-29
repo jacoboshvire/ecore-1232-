@@ -9,7 +9,7 @@ export const Header = () => {
 const HeaderContent = () => {
   return (
     <header className='header'>
-      <div className='header_container'>
+      <div className='logo_container'>
         <h1 className='header_name'>Jacob Oshevire</h1>
       </div>
     </header>
