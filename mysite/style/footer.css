@@ -8,4 +8,10 @@
 
 .footer_name {
   font-size: 3rem;
+  font-weight: 900;
+}
+
+.footer_copy {
+  font-size: 1rem;
+  font-weight: 400;
 }
