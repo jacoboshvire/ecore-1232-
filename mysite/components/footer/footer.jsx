@@ -74,7 +74,8 @@ export const Footer = () => {
 
 const FooterContent = () => {
   return (
-    <footer className='footer_container'>
+    <footer className='footer'>
+      <div className='footer_container'></div>
       <div className='footer_name_copy'>
         <h1 className='footer_name'>Jacob Oshevire</h1>
         <p className='footer_copy'>
