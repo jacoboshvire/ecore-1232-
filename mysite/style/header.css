@@ -24,3 +24,7 @@
   align-items: center;
   gap: 0.5rem;
 }
+
+.header .logo_container span {
+  background-color: var(--darksubcolor);
+}
