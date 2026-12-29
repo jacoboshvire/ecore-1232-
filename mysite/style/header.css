@@ -55,3 +55,8 @@
   background-color: var(--darkSubcolor);
   border: var(--border);
 }
+
+.header .header_contact a svg {
+  display: block;
+  fill: var(--foreground);
+}
