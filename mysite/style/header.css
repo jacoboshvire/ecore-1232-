@@ -20,4 +20,7 @@
   font-size: 1.2rem;
   font-weight: 900;
   color: var(--foreground);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
