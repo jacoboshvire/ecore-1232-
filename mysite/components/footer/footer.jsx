@@ -76,7 +76,7 @@ const FooterContent = () => {
   return (
     <footer className='footer_container'>
       <div className='footer_name_copy'>
-        <p className='footer_name'>Jacob Oshevire</p>
+        <h1 className='footer_name'>Jacob Oshevire</h1>
         <p className='footer_copy'>
           &copy; copyright 2026 Ejiro Jacob Oshevire. All rights reserved.
         </p>

@@ -5,3 +5,7 @@
   color: var(--background);
   display: flex;
 }
+
+.footer_name {
+  font-size: 3rem;
+}
