@@ -35,8 +35,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
+  width: 60px;
+  height: 60px;
   background-color: var(--subcolor);
   border-radius: 1000px;
   transition: background-color 0.3s ease;
@@ -44,7 +44,7 @@
 
 .footer_icon_link svg {
   display: block;
-  width: 24px;
-  height: 24px;
+  width: 30px;
+  height: 30px;
   fill: var(--background);
 }
