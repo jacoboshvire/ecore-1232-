@@ -67,6 +67,10 @@
   transform-origin: center;
 }
 
+.header .header_contact a:hover {
+  background-color: var(--subcolor);
+}
+
 .header .header_contact a:hover svg {
   transform: scale(1.2) rotate(10deg);
 }
