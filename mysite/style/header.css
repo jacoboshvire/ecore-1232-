@@ -58,5 +58,7 @@
 
 .header .header_contact a svg {
   display: block;
+  width: 20px;
+  height: 20px;
   fill: var(--foreground);
 }
