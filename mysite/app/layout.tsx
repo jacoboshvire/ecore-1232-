@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
 import { FlipNav } from "@/components/nav-bar/nav-bar";
+import { Footer } from "@/components/footer/footer";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -27,6 +28,7 @@ export default function RootLayout({
       <body className={`${poppins.className} ${poppins.variable}`}>
         <FlipNav />
         {children}
+        <Footer />
       </body>
     </html>
   );
