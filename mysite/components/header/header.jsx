@@ -3,7 +3,11 @@
 import React from "react";
 
 export const Header = () => {
-  return <div>Header</div>;
+  return (
+    <div>
+      <HeaderContent />
+    </div>
+  );
 };
 
 const contact = [
