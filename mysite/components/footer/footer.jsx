@@ -1,6 +1,9 @@
 /** @format */
 
-import React from "react";
+"use client";
+
+// Styles
+import "../../style/footer.css";
 
 const iconList = [
   {
