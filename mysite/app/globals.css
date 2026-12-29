@@ -8,6 +8,7 @@
   --subcolor: #f6f6f6;
   --darkSubcolor: #eaeaea;
   --border: 0.75px solid #3a3a3a87;
+  --footer-subcolor: #313131;
 }
 
 @theme inline {
