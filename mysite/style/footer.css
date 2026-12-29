@@ -4,6 +4,9 @@
   background-color: var(--foreground);
   color: var(--background);
   display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
 }
 
 .footer_name {
