@@ -57,6 +57,7 @@ const HeaderContent = () => {
   return (
     <header className='header'>
       <div className='logo_container'>
+        <span className='logo_icon'></span>
         <h1 className='header_name'>Jacoshevire</h1>
       </div>
 
