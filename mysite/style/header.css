@@ -35,3 +35,9 @@
   height: 20px;
   border-radius: 1000px;
 }
+
+.header .header_contact {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
