@@ -32,6 +32,7 @@
 }
 
 .footer_icon {
+  display: flex;
   align-items: center;
   justify-content: center;
   width: 24px;
@@ -39,9 +40,20 @@
   background-color: var(--subcolor);
 }
 
+.footer_icon_link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background-color: var(--subcolor);
+  border-radius: 9999px;
+  transition: background-color 0.3s ease;
+}
+
 .footer_icon_link svg {
   display: block;
-  width: 30px;
-  height: 30px;
+  width: 24px;
+  height: 24px;
   fill: var(--background);
 }
