@@ -32,7 +32,6 @@
 }
 
 .footer_icon {
-  display: flex;
   align-items: center;
   justify-content: center;
   width: 24px;
@@ -42,7 +41,7 @@
 
 .footer_icon_link svg {
   display: block;
-  width: 24px;
-  height: 24px;
+  width: 30px;
+  height: 30px;
   fill: var(--background);
 }
