@@ -21,7 +21,9 @@ const PageTitle = () => {
   return (
     <div className='TitleContainer'>
       <div className='Title'>
-        {pathname.includes == "/about" && <titleIconAbout />}
+        {pathname.includes("/about") && <TitleIconAbout />}
+        {pathname.includes("/work") && <TitleIconWork />}
+        {pathname.includes("/articles") && <TitleIconArticles />}
         <h2>{title.charAt(0).toUpperCase() + title.slice(1)}</h2>
       </div>
       <Backbtn />
@@ -29,7 +31,7 @@ const PageTitle = () => {
   );
 };
 
-const titleIconAbout = () => {
+const TitleIconAbout = () => {
   return (
     <svg
       width='24'
@@ -46,7 +48,7 @@ const titleIconAbout = () => {
   );
 };
 
-const titleIconWork = () => {
+const TitleIconWork = () => {
   return (
     <svg
       width='24'
@@ -65,7 +67,7 @@ const titleIconWork = () => {
   );
 };
 
-const titleIconArtciles = () => {
+const TitleIconArtciles = () => {
   return (
     <svg
       width='24'
