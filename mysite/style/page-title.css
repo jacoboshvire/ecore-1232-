@@ -37,4 +37,6 @@
 .TitleContainer .backbtn {
   display: flex;
   align-items: center;
+  padding: 2px;
+  background-color: var(--darkSubcolor);
 }
