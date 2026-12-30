@@ -18,9 +18,9 @@
   background-color: var(--subcolor);
 }
 
-/* .TitleContainer svg {
-  fill: var(--foregound);
-} */
+.TitleContainer svg {
+  fill: var(--foreground);
+}
 
 .TitleContainer .Title {
   display: flex;
