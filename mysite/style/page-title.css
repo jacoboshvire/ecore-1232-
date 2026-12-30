@@ -13,9 +13,10 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1rem;
+  padding: 1rem 2rem;
   margin: 1rem 0;
   background-color: var(--subcolor);
+  border-radius: 50px;
 }
 
 .TitleContainer svg {
