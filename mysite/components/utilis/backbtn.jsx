@@ -14,7 +14,7 @@ export default function Backbtn() {
       <div className='backIcon'>
         <BackIcon />
       </div>
-      <div className='p'>Back</div>
+      <div className='backlink'>Back</div>
     </div>
   );
 }
