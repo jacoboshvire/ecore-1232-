@@ -5,6 +5,9 @@ import Backbtn from "../utilis/backbtn";
 //navigation hook
 import { usePathname } from "next/navigation";
 
+//style
+import "../../style/page-title.css";
+
 export const Pagetitle = () => {
   return (
     <div className='page_title'>
