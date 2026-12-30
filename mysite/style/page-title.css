@@ -17,3 +17,8 @@
   margin: 1rem 0;
   background-color: var(--subcolor);
 }
+
+.TitleContainer .Title {
+  display: flex;
+  align-items: center;
+}
