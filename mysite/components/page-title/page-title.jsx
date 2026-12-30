@@ -67,7 +67,7 @@ const TitleIconWork = () => {
   );
 };
 
-const TitleIconArtciles = () => {
+const TitleIconArticles = () => {
   return (
     <svg
       width='24'
