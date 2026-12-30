@@ -4,10 +4,12 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  max-width: 1200px;
+  width: 100%;
+
   background-color: aliceblue;
 }
 
 .TitleContainer {
   width: 100%;
+  max-width: 1200px;
 }
