@@ -46,4 +46,5 @@
 .TitleContainer .backbtn .backIcon {
   background-color: var(--subcolor);
   padding: 5px;
+  border-radius: 40px;
 }
