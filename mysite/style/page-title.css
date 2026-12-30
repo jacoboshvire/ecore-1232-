@@ -6,3 +6,7 @@
   align-items: center;
   max-width: 1200px;
 }
+
+.TitleContainer {
+  width: 100%;
+}
