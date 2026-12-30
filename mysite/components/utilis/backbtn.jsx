@@ -4,8 +4,14 @@
 
 //useRoute hook
 
-import { useRoute } from "next/navigation";
+import { useRouter } from "next/navigation";
 
-export default function backbtn() {
-  return <div>backbtn</div>;
+export default function Backbtn() {
+  const router = useRouter();
+  return (
+    <div className='backbtn'>
+      <div className='backIcon'></div>
+      <div className='p'>Back</div>
+    </div>
+  );
 }
