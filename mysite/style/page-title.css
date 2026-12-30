@@ -13,7 +13,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1rem 2.3rem;
+  padding: 1rem 2.3rem 1rem 0;
   margin: 1rem 0;
   background-color: var(--subcolor);
   border-radius: 50px;
