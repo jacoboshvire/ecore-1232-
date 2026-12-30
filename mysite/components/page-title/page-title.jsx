@@ -3,6 +3,9 @@
 import React from "react";
 import Backbtn from "../utilis/backbtn";
 
+//navigation hook
+import { usePathname } from "next/navigation";
+
 export const Pagetitle = () => {
   return (
     <div className='page_title'>
@@ -12,6 +15,7 @@ export const Pagetitle = () => {
 };
 
 const PageTitle = () => {
+  const pathname = usePathname();
   return (
     <div className='TitleContainer'>
       <Backbtn />
