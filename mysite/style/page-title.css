@@ -39,5 +39,6 @@
   align-items: center;
   padding: 0.75rem;
   border-radius: 50px;
+  gap: 2rem;
   background-color: var(--darkSubcolor);
 }
