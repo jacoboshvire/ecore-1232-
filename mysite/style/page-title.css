@@ -43,6 +43,7 @@
   gap: 2rem;
   background-color: var(--darkSubcolor);
   border: var(--border);
+  cursor: pointer;
 }
 
 .TitleContainer .backbtn .backIcon {
