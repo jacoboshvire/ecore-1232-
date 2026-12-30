@@ -13,7 +13,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1rem 2rem;
+  padding: 1rem 2.3rem;
   margin: 1rem 0;
   background-color: var(--subcolor);
   border-radius: 50px;
@@ -26,6 +26,7 @@
 .TitleContainer .Title {
   display: flex;
   align-items: center;
+  gap: 1rem;
 }
 
 .TitleContainer .backbtn {
