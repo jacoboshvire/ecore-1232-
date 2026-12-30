@@ -1,7 +1,12 @@
 /** @format */
 
 import React from "react";
+import { Pagetitle } from "@/components/page-title/page-title";
 
 export default function page() {
-  return <div>page</div>;
+  return (
+    <div>
+      <Pagetitle />
+    </div>
+  );
 }
