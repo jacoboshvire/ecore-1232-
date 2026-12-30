@@ -21,6 +21,7 @@ const PageTitle = () => {
   return (
     <div className='TitleContainer'>
       <div className='Title'>
+        {pathname.includes == "/" && <titleIconAbout />}
         <h2>{title.charAt(0).toUpperCase() + title.slice(1)}</h2>
       </div>
       <Backbtn />
