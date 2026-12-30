@@ -16,8 +16,13 @@ export const Pagetitle = () => {
 
 const PageTitle = () => {
   const pathname = usePathname();
+
+  const title = pathname.split("/").filter(Boolean).pop() || "home";
   return (
     <div className='TitleContainer'>
+      <div className='Title'>
+        <h2>{/* title name */}</h2>
+      </div>
       <Backbtn />
     </div>
   );
