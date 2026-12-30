@@ -10,13 +10,15 @@ export default function Backbtn() {
   const router = useRouter();
   return (
     <div className='backbtn' onClick={() => router.Back()}>
-      <div className='backIcon'></div>
+      <div className='backIcon'>
+        <BackIcon />
+      </div>
       <div className='p'>Back</div>
     </div>
   );
 }
 
-const backIcon = () => {
+const BackIcon = () => {
   return (
     <svg
       width='24'
