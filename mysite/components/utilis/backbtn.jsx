@@ -5,7 +5,7 @@
 //useRoute hook
 
 import { useRouter } from "next/navigation";
-import "../../style/page-title.css";
+// import "../../style/page-title.css";
 
 export default function Backbtn() {
   const router = useRouter();
