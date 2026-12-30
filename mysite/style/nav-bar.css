@@ -9,6 +9,10 @@
   padding: 2rem 0;
 }
 
+.navbar-container svg {
+  fill: var(--foreground);
+}
+
 .navbar {
   display: flex;
   gap: 1rem;
