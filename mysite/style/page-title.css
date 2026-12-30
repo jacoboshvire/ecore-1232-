@@ -42,3 +42,8 @@
   gap: 2rem;
   background-color: var(--darkSubcolor);
 }
+
+.TitleContainer .backbtn .backIcon {
+  background-color: var(--subcolor);
+  padding: 5px;
+}
